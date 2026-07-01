@@ -1,0 +1,228 @@
+canonical_identifier: bkk:krp/KR6n0008/T/v1
+canonical_location: https://kanripo.org/bkk/KR6n0008/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 瑜伽師地論略纂
+  identifiers:
+    krp: KR6n0008
+    cbeta: T43n1829
+    cbeta_old_id: T43n1829
+    authorityid: CA0003828
+    json_key: T1829
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T43/T43n1829.xml
+    old_id: T43n1829
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0008_000-T.yaml, hash: 'sha256:7389a90f908c5838f08fafc475822ef3ca3743db9b20cb54c71067508e3cd0ef'}
+  - {seq: 1, filename: KR6n0008_001-T.yaml, hash: 'sha256:9b1d78e26bf5778e9ff1aee62f206035f9c26afd1b73487c64ae7635338ff11a'}
+  - {seq: 2, filename: KR6n0008_002-T.yaml, hash: 'sha256:484d2df4afc935c2121579090a0255abd07392e819ca41cfbd6c079b61b2f10b'}
+  - {seq: 3, filename: KR6n0008_003-T.yaml, hash: 'sha256:3b5f8662706a9a50a7104a5f292e60727642340c00667f00abe2a5135f437b5f'}
+  - {seq: 4, filename: KR6n0008_004-T.yaml, hash: 'sha256:26aea3baaabec1fa533c9e6c80d26d238e69b876bc02593150c22c784e4ba859'}
+  - {seq: 5, filename: KR6n0008_005-T.yaml, hash: 'sha256:3ee04d15e1636c00feeb68bb67375357bd57a2442386f34faf5f04379e403ef8'}
+  - {seq: 6, filename: KR6n0008_006-T.yaml, hash: 'sha256:794ecb9bb555868a7dfb98ac6e97c07f9ada00f87149bbc8a178740e8d131183'}
+  - {seq: 7, filename: KR6n0008_007-T.yaml, hash: 'sha256:e8de81b637d8b9ca22657d44abf1081b92c3f95bc646f3f528de2c45a25fa4bc'}
+  - {seq: 8, filename: KR6n0008_008-T.yaml, hash: 'sha256:f8bb08373479d74f5a696da75bcd2e130309905eceb601925e666ba0797c5c8f'}
+  - {seq: 9, filename: KR6n0008_009-T.yaml, hash: 'sha256:da75e75caba9f7e07805a09f2bf9784d4439d8929768962a5579f4efd9331d73'}
+  - {seq: 10, filename: KR6n0008_010-T.yaml, hash: 'sha256:f553172413e5412f02963d463cc4c6c979ffa3dc2b2c3af77ad86a095470096b'}
+  - {seq: 11, filename: KR6n0008_011-T.yaml, hash: 'sha256:7ad67d11be3cbc2f16f4df1b66488d6e72d273ae5e6bbff0e90440cff021ea45'}
+  - {seq: 12, filename: KR6n0008_012-T.yaml, hash: 'sha256:f20792962944f3f4c1409e82462b1ab28b535b3639b022538fdcc043dcb0408a'}
+  - {seq: 13, filename: KR6n0008_013-T.yaml, hash: 'sha256:667badae0473705022469ae9d34cbe61c6918328ac98c03d426b81dcc2cf7a9d'}
+  - {seq: 14, filename: KR6n0008_014-T.yaml, hash: 'sha256:bb93481eeecfe7d12b3ed4963309e6c8b44f91f339d4ba7b03f86c0a60d39b62'}
+  - {seq: 15, filename: KR6n0008_015-T.yaml, hash: 'sha256:cb49d1fb43743f2148e3b0a489aaeb7fb4475489e79fa55080bfe81e748b8e3c'}
+  - {seq: 16, filename: KR6n0008_016-T.yaml, hash: 'sha256:ed05406444bf2b58e03f02a5bd4ed105e90f7cd696c00d3e99d04af46ac8503a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6n0008_000-T.markers.yaml, hash: 'sha256:26da66b290a3a4a2f06fc94b4d9bcaa3e368532cb6f6d80522c8a73743ba517f'}
+  - {seq: 1, role: markers, filename: assets/KR6n0008_001-T.markers.yaml, hash: 'sha256:cf74c13ee33cb26474f144c25c3f3c1aaaf86e659b2e53ac4882ca1abd704835'}
+  - {seq: 2, role: markers, filename: assets/KR6n0008_002-T.markers.yaml, hash: 'sha256:dec088d96844e8400bee5a32a289a51e6cd460a8215bdd8ad761f4e11fe0c4be'}
+  - {seq: 3, role: markers, filename: assets/KR6n0008_003-T.markers.yaml, hash: 'sha256:b8335317e03494af8fd670a5c519330ec4ccd9dd1d472231f137f35bd9174a39'}
+  - {seq: 4, role: markers, filename: assets/KR6n0008_004-T.markers.yaml, hash: 'sha256:cc00fbda1ebec860fe0686009a59cfde26ebf51baca86ddd86fe47ff8d38e806'}
+  - {seq: 5, role: markers, filename: assets/KR6n0008_005-T.markers.yaml, hash: 'sha256:a5174bc65d1f4b61e339d1a81407a7d14da8f51a90c0d6f4e1de93f3742dcf51'}
+  - {seq: 6, role: markers, filename: assets/KR6n0008_006-T.markers.yaml, hash: 'sha256:d202b1a1e69ed5a7a2696d0b9f8a7820ae1cc8636e3457dc50ec6d972d2cb6a8'}
+  - {seq: 7, role: markers, filename: assets/KR6n0008_007-T.markers.yaml, hash: 'sha256:f0c1932e4101a62e0529e4633f6d59581d82d75f6707e45b92d429090f66aa78'}
+  - {seq: 8, role: markers, filename: assets/KR6n0008_008-T.markers.yaml, hash: 'sha256:3b5dcc7223be83c1c8508063f67e47426e5654343240568b16ab25b6ccd1da7a'}
+  - {seq: 9, role: markers, filename: assets/KR6n0008_009-T.markers.yaml, hash: 'sha256:aa917051730bf016cd9fd57e1ba4540a82e6ef617367f5977f1adbe9cd96d776'}
+  - {seq: 10, role: markers, filename: assets/KR6n0008_010-T.markers.yaml, hash: 'sha256:1d4db593cc76fff8230bf2a0c93f9fba75b808bb57f8f929eb12b02c337d2d11'}
+  - {seq: 11, role: markers, filename: assets/KR6n0008_011-T.markers.yaml, hash: 'sha256:ac15eb6df470b992d9f1fa0240af800433b1f69d02039e42fa44767a66daf906'}
+  - {seq: 12, role: markers, filename: assets/KR6n0008_012-T.markers.yaml, hash: 'sha256:b3fa0fdb0ca7c11a75c02d70920ed7e24bbd4ce83b02f6206e38214036cb8750'}
+  - {seq: 13, role: markers, filename: assets/KR6n0008_013-T.markers.yaml, hash: 'sha256:19df39d82a51a4a0f3675c9a40c9c0264a995a0a9594d8d9ab30c6f0201b987d'}
+  - {seq: 14, role: markers, filename: assets/KR6n0008_014-T.markers.yaml, hash: 'sha256:8425bf8cd90f77f6d290cba1e77c950a1339e6bce434e7ef837082ae1effb614'}
+  - {seq: 15, role: markers, filename: assets/KR6n0008_015-T.markers.yaml, hash: 'sha256:e5c542e8aacf0024ed9ccc2ab8aa2352507ec5e78f6c8edd4771cbb44e37a91c'}
+  - {seq: 16, role: markers, filename: assets/KR6n0008_016-T.markers.yaml, hash: 'sha256:6a93b4e71188714c16e4044c7d9fb8fb2feb7dab2cb786a8fd7bc091fdf6ccea'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6n0008_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 24789
+  label: 瑜伽師地論略纂卷第一論本第一第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0008_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 18820
+  label: 瑜伽師地論略纂卷第二論本第三第四第五
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0008_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 22987
+  label: 瑜伽師地論略纂卷第三論本第六第七第八
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0008_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 23318
+  label: 瑜伽師地論略纂卷第四論本第九第十
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6n0008_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 25196
+  label: 瑜伽師地論略纂卷第五論本第十一第十二
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6n0008_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 15170
+  label: 瑜伽師地論略纂卷第六論本第十三第十四第十五
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0008_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 18075
+  label: 瑜伽師地論略纂卷第七論本第十六七八九二十
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6n0008_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 13086
+  label: 瑜伽師地論略纂卷第八論本自第二十一至第三十
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6n0008_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 12618
+  label: 瑜伽師地論略纂卷第九論本第三十三第三十四
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6n0008_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 13588
+  label: '瑜伽師地論略纂卷第十
+
+    論本第三十五六　菩薩地第一第二'
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0008_T_011-juan-start
+    span:
+    - body
+    - 0
+    - 18625
+  label: '瑜伽師地論略纂卷第十一
+
+    論本第三十七八九四十四十一二三四'
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0008_T_012-juan-start
+    span:
+    - body
+    - 0
+    - 21985
+  label: '瑜伽師地論略纂卷第十二
+
+    論本第四十四五六七八九五十'
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6n0008_T_013-juan-start
+    span:
+    - body
+    - 0
+    - 30119
+  label: 瑜伽師地論略纂卷第十三論本第五十一二三
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0008_T_014-juan-start
+    span:
+    - body
+    - 0
+    - 20631
+  label: 瑜伽師地論略纂卷第十四論本第五十四五
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6n0008_T_015-juan-start
+    span:
+    - body
+    - 0
+    - 21781
+  label: '瑜伽師地論略纂卷第十五
+
+    論本第五十六七八九六十'
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6n0008_T_016-juan-start
+    span:
+    - body
+    - 0
+    - 11788
+  label: '瑜伽師地論略纂卷第十六
+
+    論本六十一二三四五六'
+  type: juan
+  level: 1
+hash: sha256:c3c4bc6d0473cff242505123eb6fba99344e7b642a43c68335b51dcfa8128e00
